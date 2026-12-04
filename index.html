@@ -104,6 +104,7 @@
     .initials { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 16px; background: var(--blue-light); color: #315fc5; font-weight: 900; }
     .person .role { color: var(--blue); font-size: .7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
     .person h3 { color: var(--navy); font-size: 1.1rem; line-height: 1.3; margin: 0; }
+    .person p { margin: 8px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.5; }
     .campaign-section { background: var(--navy); color: #fff; }
     .campaign-box { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
     .campaign-box h2 { color: #fff; }
@@ -111,14 +112,6 @@
     .campaign-side { min-width: 210px; border-left: 1px solid rgba(255,255,255,.18); padding-left: 32px; }
     .campaign-side strong { display: block; font-size: 1.05rem; }
     .campaign-side span { color: #aab6c9; font-size: .82rem; }
-    .faq-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
-    .faq-intro p { color: var(--muted); max-width: 340px; }
-    .faq-item { border-bottom: 1px solid var(--line); padding: 20px 0; }
-    .faq-item summary { list-style: none; cursor: pointer; color: var(--navy); font-weight: 800; display: flex; justify-content: space-between; gap: 20px; }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary:after { content: "+"; color: var(--blue); font-size: 1.35rem; line-height: 1; }
-    .faq-item[open] summary:after { content: "−"; }
-    .faq-item p { color: var(--muted); margin: 13px 0 0; font-size: .92rem; }
     footer { background: #0b1422; color: #aab5c5; padding: 34px 0; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 25px; flex-wrap: wrap; }
     .footer-brand { color: #fff; font-weight: 900; letter-spacing: .04em; }
@@ -140,7 +133,6 @@
       .nav-links { gap: 17px; }
       .hero-grid { grid-template-columns: 1fr .75fr; gap: 15px; }
       .hero-visual { transform: scale(.85); }
-      .faq-layout { gap: 38px; }
       .team-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 720px) {
@@ -162,7 +154,7 @@
       section.content-section { padding: 76px 0; }
       .section-top { display: block; }
       .section-description { margin-top: 18px; }
-      .idea-grid, .faq-layout, .program-topics { grid-template-columns: 1fr; }
+      .idea-grid, .program-topics { grid-template-columns: 1fr; }
       .campaign-box { align-items: flex-start; flex-direction: column; }
       .campaign-side { border-left: 0; border-top: 1px solid rgba(255,255,255,.18); padding: 22px 0 0; }
     }
@@ -192,7 +184,6 @@
         <a href="#programm">Programm</a>
         <a href="#team">Team</a>
         <a href="#wahlkampf">Aktuelles</a>
-        <a href="#fragen">Kontakt</a>
       </nav>
       <a class="nav-action" href="#programm">Unsere Ziele <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks">☰</button>
@@ -232,7 +223,7 @@
     <section class="content-section" id="idee">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">01 / Über uns</div><h2>Wofür wir stehen.</h2></div>
+          <div><div class="section-kicker">Über uns</div><h2>Wofür wir stehen.</h2></div>
           <p class="section-description">JSD bringt Menschen und Ideen zusammen. Hier findet ihr unsere Leitidee, unsere Werte und die Ziele, die uns verbinden.</p>
         </div>
         <div class="idea-grid">
@@ -246,7 +237,7 @@
     <section class="content-section program-section" id="programm">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">02 / Unser Programm</div><h2>Fünf Themen.<br>Eine bessere Zukunft.</h2></div>
+          <div><div class="section-kicker">Unser Programm</div><h2>Unsere Themen</h2></div>
           <p class="section-description">Unsere Vorschläge reichen von moderner Bildung bis zum Schutz von Umwelt und Tieren. Hier sind die Schwerpunkte unseres Programms.</p>
         </div>
         <div class="program-topics">
@@ -308,16 +299,16 @@
     <section class="content-section" id="team">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">03 / Die Menschen</div><h2>Das Team hinter JSD.</h2></div>
+          <div><div class="section-kicker">Die Menschen</div><h2>Das Team hinter JSD.</h2></div>
           <p class="section-description">Sechs Menschen, gemeinsame Ideen und ein Ziel: unsere Vorstellungen überzeugend zu vertreten.</p>
         </div>
         <div class="team-grid">
-          <article class="person reveal"><div class="person-top"><div class="initials">KK</div><span class="role">Spitzenkandidat</span></div><h3>Kostiantyn Kruglovskyi</h3></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">HT</div><span class="role">Team</span></div><h3>Hugo Träger</h3></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">ES</div><span class="role">Team</span></div><h3>Eric Schmidt</h3></article>
-          <article class="person reveal"><div class="person-top"><div class="initials">LE</div><span class="role">Team</span></div><h3>Len Einenkel</h3></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">LP</div><span class="role">Team</span></div><h3>Leopold Plewka</h3></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">JÁ</div><span class="role">Team</span></div><h3>Jonathan Ápro</h3></article>
+          <article class="person reveal"><div class="person-top"><div class="initials">KK</div><span class="role">Spitzenkandidat</span></div><h3>Kostiantyn Kruglovskyi</h3><p>Vorsitzender der Partei</p></article>
+          <article class="person reveal delay-1"><div class="person-top"><div class="initials">HT</div><span class="role">Team</span></div><h3>Hugo Träger</h3><p>Informationen recherchieren</p></article>
+          <article class="person reveal delay-2"><div class="person-top"><div class="initials">ES</div><span class="role">Team</span></div><h3>Eric Schmidt</h3><p>Themen vorschlagen</p></article>
+          <article class="person reveal"><div class="person-top"><div class="initials">LE</div><span class="role">Team</span></div><h3>Len Einenkel</h3><p>Informationen recherchieren</p></article>
+          <article class="person reveal delay-1"><div class="person-top"><div class="initials">LP</div><span class="role">Team</span></div><h3>Leopold Plewka</h3><p>Informationen recherchieren und aufschreiben</p></article>
+          <article class="person reveal delay-2"><div class="person-top"><div class="initials">JÁ</div><span class="role">Team</span></div><h3>Jonathan Ápro</h3><p>Zusatzinfos recherchieren und ergänzen</p></article>
         </div>
       </div>
     </section>
@@ -325,7 +316,7 @@
     <section class="content-section campaign-section" id="wahlkampf">
       <div class="wrap campaign-box">
         <div class="reveal">
-          <div class="eyebrow">04 / Einblicke</div>
+          <div class="eyebrow">Einblicke</div>
           <h2>Unsere Ideen.<br>Unsere Stimmen.</h2>
           <p>Hier gibt es Neuigkeiten, Einblicke in unsere Arbeit, unsere Wahlrede und Materialien rund um JSD.</p>
           <!-- TODO: Hier Link zur Wahlrede oder zu Materialien einfügen, z. B.
@@ -335,24 +326,6 @@
       </div>
     </section>
 
-    <section class="content-section" id="fragen">
-      <div class="wrap faq-layout">
-        <div class="faq-intro reveal">
-          <div class="section-kicker">05 / Fragen &amp; Antworten</div>
-          <h2>Du möchtest<br>mehr wissen?</h2>
-          <p>Hier beantworten wir die wichtigsten Fragen rund um JSD und unsere Ziele.</p>
-        </div>
-        <div class="reveal delay-1">
-          <details class="faq-item"><summary>Wofür steht JSD?</summary><p>JSD steht für „Junge Stimme Deutschlands“. Wir wollen besonders jungen Menschen eine Stimme geben und uns für eine bessere Zukunft einsetzen.</p></details>
-          <details class="faq-item"><summary>Wer gehört zum Team?</summary><p>Unser Team besteht aus Kostiantyn Kruglovskyi, Hugo Träger, Eric Schmidt, Len Einenkel, Leopold Plewka und Jonathan Ápro.</p></details>
-          <details class="faq-item"><summary>Welche Themen sind euch wichtig?</summary><p>Unsere fünf Schwerpunkte sind Schulsystem, Umweltschutz, Menschenrechte, Wirtschaft und Tierschutz.</p></details>
-          <details class="faq-item"><summary>Wie kann ich euch erreichen?</summary>
-            <!-- TODO: Echte Kontaktdaten eintragen, z. B. <a href="mailto:deine@mail.de">deine@mail.de</a> -->
-            <p>Kontaktdaten folgen in Kürze.</p>
-          </details>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
