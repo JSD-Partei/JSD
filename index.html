@@ -35,8 +35,8 @@
     .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.9); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(16,27,43,.08); }
     .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .brand { display: flex; align-items: center; }
-    .brand img { width: 54px; height: 54px; object-fit: contain; display: block; }
-    .brand-fallback { width: 48px; height: 48px; border-radius: 14px; display: none; place-items: center; color: #fff; background: var(--navy); font-size: .85rem; font-weight: 900; }
+    .brand img { width: 54px; height: 54px; object-fit: contain; display: block; border-radius: 16px; }
+    .brand-fallback { width: 48px; height: 48px; border-radius: 16px; display: none; place-items: center; color: #fff; background: var(--navy); font-size: .85rem; font-weight: 900; }
     .nav-links { display: flex; align-items: center; gap: 30px; font-size: .88rem; font-weight: 650; color: #536075; }
     .nav-links a { transition: color .25s ease; }
     .nav-links a:hover, .nav-links a.active { color: var(--blue); }
@@ -62,8 +62,8 @@
     .button.outline:hover { background: rgba(255,255,255,.08); }
     .hero-visual { min-height: 360px; display: grid; place-items: center; position: relative; }
     .hero-orbit { width: min(340px, 80vw); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255,255,255,.17); display: grid; place-items: center; box-shadow: 0 0 0 28px rgba(255,255,255,.025), 0 0 0 58px rgba(255,255,255,.018); animation: float 7s ease-in-out infinite; }
-    .hero-logo { width: 190px; height: 190px; object-fit: contain; padding: 18px; border-radius: 34px; background: rgba(255,255,255,.96); box-shadow: 0 25px 80px rgba(0,0,0,.25); }
-    .hero-logo-fallback { width: 190px; height: 190px; border-radius: 34px; background: #fff; color: var(--navy); display: none; place-items: center; font-size: 3.5rem; font-weight: 950; letter-spacing: -.1em; box-shadow: 0 25px 80px rgba(0,0,0,.25); }
+    .hero-logo { width: 190px; height: 190px; object-fit: contain; padding: 18px; border-radius: 48px; background: rgba(255,255,255,.96); box-shadow: 0 25px 80px rgba(0,0,0,.25); }
+    .hero-logo-fallback { width: 190px; height: 190px; border-radius: 48px; background: #fff; color: var(--navy); display: none; place-items: center; font-size: 3.5rem; font-weight: 950; letter-spacing: -.1em; box-shadow: 0 25px 80px rgba(0,0,0,.25); }
     .hero-label { position: absolute; right: 0; bottom: 13%; padding: 12px 17px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.17); border-radius: 12px; color: #e5eaf4; font-size: .78rem; backdrop-filter: blur(10px); }
     .hero-label strong { display: block; font-size: .95rem; color: #fff; }
 
@@ -147,7 +147,7 @@
       .hero-grid { grid-template-columns: 1fr; padding: 82px 0 72px; }
       .hero-visual { min-height: 250px; transform: none; margin-top: 15px; }
       .hero-orbit { width: 220px; }
-      .hero-logo, .hero-logo-fallback { width: 130px; height: 130px; border-radius: 25px; }
+      .hero-logo, .hero-logo-fallback { width: 130px; height: 130px; border-radius: 36px; }
       .hero-label { right: 4%; bottom: 0; }
       .strip-inner { grid-template-columns: 1fr; padding: 8px 0; }
       .strip-item, .strip-item:first-child { padding: 13px 0; border-right: 0; border-bottom: 1px solid var(--line); }
@@ -161,7 +161,6 @@
     }
     @media (max-width: 480px) {
       .brand { min-width: 0; }
-     
       .brand img, .brand-fallback { width: 42px; height: 42px; }
       h1 { font-size: clamp(2.5rem, 11vw, 3.4rem); }
       .team-grid { grid-template-columns: 1fr; }
@@ -271,119 +270,4 @@
                 <li>Erneuerbare Energien wie Windkraft, Solarenergie und Wasserkraft fördern</li>
                 <li>Wälder besser vor Rodung schützen</li>
                 <li>Mehr Mischwälder anpflanzen</li>
-                <li>Ziel: Solarzellen auf jedem privaten Haushalt</li>
-              </ul>
-            </div>
-          </article>
-          <article class="topic-card reveal">
-            <div><div class="topic-kicker">Gleichberechtigung &amp; Menschenrechte</div><h3>Rechte für alle stärken</h3>
-              <ul>
-                <li>Mehr Rechte für Menschen mit Asyl: Niemand wird aus irgendeinem Grund abgeschoben</li>
-                <li>Frauen bekommen das gleiche Gehalt wie Männer</li>
-                <li>Frauenprodukte günstiger machen, im besten Fall gratis</li>
-              </ul>
-            </div>
-          </article>
-          <article class="topic-card reveal delay-1">
-            <div><div class="topic-kicker">Wirtschaft &amp; Arbeit</div><h3>Faire Chancen schaffen</h3>
-              <ul>
-                <li>Einen Mindestlohn von 16,20 € unterstützen</li>
-                <li>Das Rentensystem verbessern</li>
-                <li>Mehr Arbeitsplätze schaffen</li>
-              </ul>
-            </div>
-          </article>
-          <article class="topic-card reveal delay-2">
-            <div><div class="topic-kicker">Tierschutz</div><h3>Tiere besser schützen</h3>
-              <ul>
-                <li>Tierquälerei konsequent bekämpfen</li>
-                <li>Bessere Bedingungen in der Tierhaltung schaffen</li>
-                <li>Massentierhaltung verbieten</li>
-                <li>Mehr Geld für Tierheime bereitstellen</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section" id="team">
-      <div class="wrap">
-        <div class="section-top reveal">
-          <div><div class="section-kicker">Mitglieder</div><h2>Das Team hinter JSD.</h2></div>
-          <p class="section-description">Sechs Menschen, gemeinsame Ideen und ein Ziel: Wir wollen junge Menschen erreichen und zeigen, dass ihre Stimme zählt.</p>
-        </div>
-        <div class="team-grid">
-          <article class="person reveal"><div class="person-top"><div class="initials">KK</div><span class="role">Spitzenkandidat</span></div><h3>Kostiantyn Kruglovskyi</h3><p>Vorsitzender der Partei</p></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">HT</div></div><h3>Hugo Träger</h3><p>Informationen recherchieren</p></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">ES</div></div><h3>Eric Schmidt</h3><p>Themen vorschlagen</p></article>
-          <article class="person reveal"><div class="person-top"><div class="initials">LE</div></div><h3>Len Einenkel</h3><p>Informationen recherchieren</p></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">LP</div></div><h3>Leopold Plewka</h3><p>Informationen recherchieren und aufschreiben</p></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">JÁ</div></div><h3>Jonathan Ápro</h3><p>Zusatzinfos recherchieren und ergänzen</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section campaign-section" id="wahlkampf">
-      <div class="wrap campaign-box">
-        <div class="reveal">
-          <div class="eyebrow">Einblicke</div>
-          <h2>Unsere Ideen.<br>Unsere Stimmen.</h2>
-          <p>Hier gibt es Neuigkeiten, Einblicke in unsere Arbeit, unsere Wahlrede und Materialien rund um JSD.</p>
-          <!-- TODO: Hier Link zur Wahlrede oder zu Materialien einfügen, z. B.
-               <p><a class="button" href="wahlrede.pdf">Wahlrede ansehen</a></p> -->
-        </div>
-        <div class="campaign-side reveal delay-1"><strong>JSD – Junge Stimme Deutschlands</strong><span>Deine Stimme. Deine Zukunft.</span></div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <div class="footer-brand">JSD – JUNGE STIMME DEUTSCHLANDS<span>DEINE STIMME. DEINE ZUKUNFT.</span></div>
-      <div class="footer-note">© <span id="year"></span> JSD · Alle Rechte vorbehalten</div>
-    </div>
-  </footer>
-
-  <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
-
-    function closeMenu() {
-      navLinks.classList.remove('open');
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.textContent = '☰';
-    }
-    menuToggle.addEventListener('click', () => {
-      const open = navLinks.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(open));
-      menuToggle.textContent = open ? '✕' : '☰';
-    });
-    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && navLinks.classList.contains('open')) { closeMenu(); menuToggle.focus(); }
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Einblenden beim Scrollen
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-    // Aktiven Menüpunkt hervorheben
-    const spy = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        navLinks.querySelectorAll('a').forEach(a =>
-          a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
-  </script>
-</body>
-</html>
+                <!-- ⚠️ HIER ENDETE DEIN HOCHGELADENER CODE ("Ziel: Solarzellen ..."). Füge ab hier deinen restlichen Code ein. -->
