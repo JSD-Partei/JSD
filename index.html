@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101b2b">
-  <meta name="description" content="JSD – Junge Stimme Deutschlands. Deine Stimme. Deine Zukunft.">
+  <meta name="description" content="JSD – Junge Stimme Deutschlands. Gemeinsam Zukunft gestalten.">
   <meta property="og:title" content="JSD – Junge Stimme Deutschlands">
-  <meta property="og:description" content="Deine Stimme. Deine Zukunft.">
+  <meta property="og:description" content="Gemeinsam Zukunft gestalten.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101b2b'/%3E%3Ctext x='32' y='41' font-size='24' font-weight='900' text-anchor='middle' fill='white' font-family='sans-serif'%3EJSD%3C/text%3E%3C/svg%3E">
   <title>JSD – Junge Stimme Deutschlands</title>
@@ -52,7 +52,8 @@
     .hero:after { content: ""; position: absolute; width: 420px; height: 420px; right: 7%; bottom: -240px; border-radius: 50%; background: rgba(71,120,230,.35); filter: blur(70px); }
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 45px; padding: 100px 0 110px; }
     .eyebrow { color: #9eb9ff; font-size: .74rem; font-weight: 850; letter-spacing: .19em; text-transform: uppercase; }
-    h1 { margin: 22px 0 24px; font-size: clamp(3.6rem, 7.5vw, 6.7rem); line-height: .98; letter-spacing: -.075em; font-weight: 900; }
+    .hero-tagline { margin: 18px 0 25px; color: #c3ccda; font-size: clamp(1rem, 1.8vw, 1.3rem); font-weight: 600; letter-spacing: .015em; }
+    h1 { margin: 0; font-size: clamp(3.2rem, 7vw, 6.2rem); line-height: 1.02; letter-spacing: -.065em; font-weight: 900; max-width: 760px; }
     h1 span { color: #91adff; }
     .hero-copy { max-width: 590px; color: #c3ccda; font-size: 1.08rem; margin: 0 0 34px; }
     .hero-buttons { display: flex; flex-wrap: wrap; gap: 13px; }
@@ -89,14 +90,22 @@
     .idea-card h3 { margin: 35px 0 9px; color: var(--navy); font-size: 1.35rem; letter-spacing: -.03em; }
     .idea-card p { color: var(--muted); margin: 0; font-size: .93rem; }
     .program-section { background: #eaf0fa; }
-    .program-topics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .topic-card { display: grid; grid-template-columns: 54px 1fr; gap: 18px; padding: 28px; background: #fff; border: 1px solid rgba(16,27,43,.07); border-radius: var(--radius); transition: transform .3s, box-shadow .3s; }
+    .program-topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+    .topic-card { display: block; min-width: 0; width: 100%; padding: 32px; background: #fff; border: 1px solid rgba(16,27,43,.07); border-radius: var(--radius); transition: transform .3s, box-shadow .3s; }
     .topic-card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(23,34,53,.08); }
     .topic-index { color: var(--blue); font-size: 1.15rem; font-weight: 900; }
     .topic-kicker { color: var(--blue); font-size: .68rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
     .topic-card h3 { margin: 5px 0 12px; color: var(--navy); font-size: 1.35rem; letter-spacing: -.035em; }
-    .topic-card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: .9rem; }
-    .topic-card li { padding: 4px 0; }
+    .topic-card ul { width: 100%; min-width: 0; margin: 0; padding-left: 22px; color: var(--muted); font-size: .96rem; }
+    .topic-card li { padding: 6px 0; line-height: 1.65; }
+    .goals-block { margin-top: 42px; padding: 34px; background: #fff; border: 1px solid rgba(16,27,43,.07); border-radius: var(--radius); }
+    .goals-heading h3 { margin: 7px 0; color: var(--navy); font-size: 1.65rem; letter-spacing: -.04em; }
+    .goals-heading p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .goals-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 24px; }
+    .goal-column { padding: 20px; background: #f5f7fb; border-radius: 14px; }
+    .goal-period { display: inline-block; padding: 6px 11px; border-radius: 999px; background: #e2eaff; color: var(--blue); font-size: .72rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; }
+    .goal-column ul { padding-left: 18px; margin: 13px 0 0; color: var(--muted); font-size: .86rem; }
+    .goal-column li { padding: 4px 0; }
     .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
     .person { padding: 27px; background: #17263a; border: 1px solid #243752; border-radius: var(--radius); transition: transform .3s, box-shadow .3s; }
     .person:hover { transform: translateY(-6px); box-shadow: 0 18px 38px rgba(16,27,43,.28); }
@@ -104,10 +113,15 @@
     .initials { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 16px; background: rgba(71,120,230,.22); color: #a9c0ff; font-weight: 900; }
     .person .role { color: #9eb9ff; font-size: .7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
     .person h3 { color: #fff; font-size: 1.1rem; line-height: 1.3; margin: 0; }
+    .person-task { color: #b8c5d8; font-size: .86rem; line-height: 1.55; margin: 12px 0 0; }
     .campaign-section { background: var(--navy); color: #fff; }
     .campaign-box { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
     .campaign-box h2 { color: #fff; }
     .campaign-box p { max-width: 530px; color: #bac5d6; margin: 18px 0 0; }
+    .campaign-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin-top: 25px; max-width: 690px; }
+    .campaign-facts div { padding: 15px 17px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.055); border-radius: 12px; }
+    .campaign-facts strong { display: block; color: #fff; font-size: .88rem; margin-bottom: 5px; }
+    .campaign-facts span { display: block; color: #bac5d6; font-size: .8rem; line-height: 1.5; }
     .campaign-side { min-width: 210px; border-left: 1px solid rgba(255,255,255,.18); padding-left: 32px; }
     .campaign-side strong { display: block; font-size: 1.05rem; }
     .campaign-side span { color: #aab6c9; font-size: .82rem; }
@@ -162,8 +176,10 @@
       section.content-section { padding: 76px 0; }
       .section-top { display: block; }
       .section-description { margin-top: 18px; }
-      .idea-grid, .faq-layout, .program-topics { grid-template-columns: 1fr; }
+      .idea-grid, .faq-layout, .program-topics, .goals-columns { grid-template-columns: 1fr; }
+      .goals-block { padding: 22px; }
       .campaign-box { align-items: flex-start; flex-direction: column; }
+      .campaign-facts { grid-template-columns: 1fr; }
       .campaign-side { border-left: 0; border-top: 1px solid rgba(255,255,255,.18); padding: 22px 0 0; }
     }
     @media (max-width: 480px) {
@@ -203,9 +219,9 @@
     <section class="hero" id="start">
       <div class="wrap hero-grid">
         <div class="hero-content">
-          <div class="eyebrow">JSD · Junge Stimme Deutschlands</div>
-          <h1>Deine Stimme.<br><span>Deine Zukunft.</span></h1>
-          <p class="hero-copy">Wir stehen für neue Perspektiven, klare Ideen und den Mut, Dinge gemeinsam zu gestalten. Entdecke, wer wir sind und was uns antreibt.</p>
+          <h1>JSD –<br><span>Junge Stimme Deutschlands</span></h1>
+          <p class="hero-tagline">Gemeinsam Zukunft gestalten.</p>
+          <p class="hero-copy">Wir setzen uns für die Verbesserung des Alltags junger Menschen ein. Unser Programm verbindet bessere Bildung, Umweltschutz, Menschenrechte, faire Chancen und Tierschutz.</p>
           <div class="hero-buttons">
             <a class="button" href="#idee">JSD kennenlernen <span aria-hidden="true">↗</span></a>
             <a class="button outline" href="#programm">Zum Wahlprogramm</a>
@@ -232,13 +248,13 @@
     <section class="content-section" id="idee">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">01 / Über uns</div><h2>Wofür wir stehen.</h2></div>
-          <p class="section-description">JSD bringt Menschen und Ideen zusammen. Hier findet ihr unsere Leitidee, unsere Werte und die Ziele, die uns verbinden.</p>
+          <div><div class="section-kicker">Über uns</div><h2>Wofür wir stehen.</h2></div>
+          <p class="section-description">JSD steht für „Junge Stimme Deutschlands“. Wir wollen uns für die Verbesserung des Alltags junger Menschen einsetzen und ihnen bessere Zukunftschancen ermöglichen. Dazu gehört für uns auch, die Umwelt zu schützen.</p>
         </div>
         <div class="idea-grid">
-          <article class="idea-card reveal"><div class="card-number">01 — JUNGE MENSCHEN</div><h3>Eine starke Stimme</h3><p>Wir setzen uns besonders für junge Menschen ein, damit sie ihren Alltag verbessern und eine bessere Zukunft gestalten können.</p></article>
-          <article class="idea-card reveal delay-1"><div class="card-number">02 — BESSERE BILDUNG</div><h3>Chancen schaffen</h3><p>Gute Schulen, zeitgemäße Lehrpläne und Medienkompetenz sollen junge Menschen auf das Leben vorbereiten.</p></article>
-          <article class="idea-card reveal delay-2"><div class="card-number">03 — VERANTWORTUNG</div><h3>Zukunft schützen</h3><p>Eine bessere Zukunft bedeutet für uns auch, Umwelt, Menschenrechte und Tiere stärker zu schützen.</p></article>
+          <article class="idea-card reveal"><div class="card-number">JUNGE MENSCHEN</div><h3>Eine starke Stimme</h3><p>Wir setzen uns besonders für junge Menschen ein, damit sie ihren Alltag verbessern und eine bessere Zukunft gestalten können.</p></article>
+          <article class="idea-card reveal delay-1"><div class="card-number">BESSERE BILDUNG</div><h3>Chancen schaffen</h3><p>Gute Schulen, zeitgemäße Lehrpläne und Medienkompetenz sollen junge Menschen auf das Leben vorbereiten.</p></article>
+          <article class="idea-card reveal delay-2"><div class="card-number">VERANTWORTUNG</div><h3>Zukunft schützen</h3><p>Eine bessere Zukunft bedeutet für uns auch, Umwelt, Menschenrechte und Tiere stärker zu schützen.</p></article>
         </div>
       </div>
     </section>
@@ -246,52 +262,55 @@
     <section class="content-section program-section" id="programm">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">02 / Unser Programm</div><h2>Fünf Themen.<br>Eine bessere Zukunft.</h2></div>
+          <div><div class="section-kicker">Unser Programm</div><h2>Fünf Themen.<br>Eine bessere Zukunft.</h2></div>
           <p class="section-description">Unsere Vorschläge reichen von moderner Bildung bis zum Schutz von Umwelt und Tieren. Hier sind die Schwerpunkte unseres Programms.</p>
         </div>
         <div class="program-topics">
           <article class="topic-card reveal">
-            <div class="topic-index">01</div>
+            
             <div><div class="topic-kicker">Bildung &amp; Zukunft</div><h3>Ein modernes Schulsystem</h3>
               <ul>
                 <li>Lehrpläne erneuern und an die heutige Zeit anpassen</li>
-                <li>Mehr Lehrkräfte und bessere Unterstützung für Schulen</li>
-                <li>Ein neues Schulfach zur Medienkompetenz einführen</li>
-                <li>Mehr Geld für eine bessere Ausstattung der Schulen bereitstellen</li>
+                <li>Die Förderung von Lehrkräften stärken</li>
+                <li>Ein neues Schulfach „Medienkompetenz“ einführen, um auf das digitale Leben vorzubereiten</li>
+                <li>Schulen mehr Geld für eine bessere Ausstattung zur Verfügung stellen</li>
               </ul>
             </div>
           </article>
           <article class="topic-card reveal delay-1">
-            <div class="topic-index">02</div>
+            
             <div><div class="topic-kicker">Umwelt &amp; Klima</div><h3>Unsere Umwelt schützen</h3>
               <ul>
-                <li>Erneuerbare Energien wie Wind-, Solar- und Wasserkraft fördern</li>
-                <li>Wälder besser schützen und mehr Mischwälder schaffen</li>
-                <li>Solaranlagen auf privaten Dächern stärker unterstützen</li>
+                <li>Erneuerbare Energien wie Windkraft, Solarenergie und Wasserkraft fördern</li>
+                <li>Wälder besser vor Rodung schützen und mehr Mischwälder schaffen</li>
+                <li>Solaranlagen für private Haushalte fördern</li>
+                <li>Mehr Bäume pflanzen und Alternativen zu Plastik finden</li>
               </ul>
             </div>
           </article>
           <article class="topic-card reveal">
-            <div class="topic-index">03</div>
+            
             <div><div class="topic-kicker">Gleichberechtigung &amp; Menschenrechte</div><h3>Rechte für alle stärken</h3>
               <ul>
-                <li>Menschenrechte achten und den Schutz von Menschen mit Asylbedarf stärken</li>
-                <li>Gleichberechtigung von Frauen und Männern fördern</li>
+                <li>Mehr Rechte und Schutz für Menschen mit Asylbedarf; niemand soll aus beliebigen Gründen abgeschoben werden</li>
+                <li>Die Gleichberechtigung von Frauen und Männern stärken</li>
+                <li>Frauenprodukte günstiger anbieten</li>
               </ul>
             </div>
           </article>
           <article class="topic-card reveal delay-1">
-            <div class="topic-index">04</div>
+            
             <div><div class="topic-kicker">Wirtschaft &amp; Arbeit</div><h3>Faire Chancen schaffen</h3>
               <ul>
                 <li>Einen Mindestlohn von 16,20 € unterstützen</li>
                 <li>Das Rentensystem verbessern</li>
                 <li>Mehr Arbeitsplätze schaffen</li>
+                <li>Bürokratie begrenzen</li>
               </ul>
             </div>
           </article>
           <article class="topic-card reveal delay-2">
-            <div class="topic-index">05</div>
+            
             <div><div class="topic-kicker">Tierschutz</div><h3>Tiere besser schützen</h3>
               <ul>
                 <li>Tierquälerei konsequent bekämpfen</li>
@@ -302,22 +321,59 @@
             </div>
           </article>
         </div>
+
+        <div class="goals-block reveal">
+          <div class="goals-heading">
+            <h3>Unser Programm</h3>
+          </div>
+          <div class="goals-columns">
+            <article class="goal-column">
+              <span class="goal-period">Kurzfristig</span>
+              <ul>
+                <li>Einen Mietpreisdeckel einführen</li>
+                <li>Eine Reichensteuer einführen</li>
+                <li>Mehr Mülleimer aufstellen</li>
+              </ul>
+            </article>
+            <article class="goal-column">
+              <span class="goal-period">Mittelfristig</span>
+              <ul>
+                <li>Mehr Lehrkräfte gewinnen</li>
+                <li>Frauenprodukte günstiger machen</li>
+                <li>Den Mindestlohn erhöhen</li>
+                <li>Bürokratie begrenzen</li>
+              </ul>
+            </article>
+            <article class="goal-column">
+              <span class="goal-period">Langfristig</span>
+              <ul>
+                <li>Mehr Geld für Tierheime bereitstellen</li>
+                <li>Erneuerbare Energien fördern</li>
+                <li>Mehr Arbeitsplätze schaffen</li>
+                <li>Ein Schulfach Medienkompetenz einführen</li>
+                <li>Einen neuen Lehrplan entwickeln</li>
+                <li>Mehr Bäume pflanzen</li>
+                <li>Ersatz für Plastikmüll finden</li>
+              </ul>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="content-section" id="team">
       <div class="wrap">
         <div class="section-top reveal">
-          <div><div class="section-kicker">03 / Die Menschen</div><h2>Das Team hinter JSD.</h2></div>
+          <div><div class="section-kicker">Unser Team</div><h2>Die Menschen hinter JSD.</h2></div>
           <p class="section-description">Sechs Menschen, gemeinsame Ideen und ein Ziel: unsere Vorstellungen überzeugend zu vertreten.</p>
         </div>
         <div class="team-grid">
-          <article class="person reveal"><div class="person-top"><div class="initials">KK</div><span class="role">Spitzenkandidat</span></div><h3>Kostiantyn Kruglovskyi</h3></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">HT</div><span class="role">Team</span></div><h3>Hugo Träger</h3></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">ES</div><span class="role">Team</span></div><h3>Eric Schmidt</h3></article>
-          <article class="person reveal"><div class="person-top"><div class="initials">LE</div><span class="role">Team</span></div><h3>Len Einenkel</h3></article>
-          <article class="person reveal delay-1"><div class="person-top"><div class="initials">LP</div><span class="role">Team</span></div><h3>Leopold Plewka</h3></article>
-          <article class="person reveal delay-2"><div class="person-top"><div class="initials">JÁ</div><span class="role">Team</span></div><h3>Jonathan Ápro</h3></article>
+          <article class="person reveal"><div class="person-top"><div class="initials">KK</div><span class="role">Vorsitzender · Spitzenkandidat</span></div><h3>Kostiantyn Kruglovskyi</h3><p class="person-task">Leitet das Team und vertritt JSD als Spitzenkandidat.</p></article>
+          <article class="person reveal delay-1"><div class="person-top"><div class="initials">HT</div><span class="role">Recherche</span></div><h3>Hugo Träger</h3><p class="person-task">Recherchiert Informationen und Hintergründe für die Arbeit der JSD.</p></article>
+          <article class="person reveal delay-2"><div class="person-top"><div class="initials">ES</div><span class="role">Recherche</span></div><h3>Eric Schmidt</h3><p class="person-task">Recherchiert Informationen und ergänzt wichtige Inhalte.</p></article>
+          <article class="person reveal"><div class="person-top"><div class="initials">LE</div><span class="role">Stellvertretender Vorsitzender</span></div><h3>Len Einenkel</h3><p class="person-task">Ist stellvertretender Vorsitzender und Vize-Spitzenkandidat. Unterstützt den Vorsitzenden, recherchiert Informationen und wirkt an der Videovorstellung mit.</p></article>
+          <article class="person reveal delay-1"><div class="person-top"><div class="initials">LP</div><span class="role">Dokumentation & Recherche</span></div><h3>Leopold Plewka</h3><p class="person-task">Schreibt Informationen auf und recherchiert weitere Inhalte.</p></article>
+          <article class="person reveal delay-2"><div class="person-top"><div class="initials">JÁ</div><span class="role">Zusatzinformationen</span></div><h3>Jonathan Ápro</h3><p class="person-task">Sammelt und ergänzt Zusatzinformationen und wirkt an der Videovorstellung mit.</p></article>
         </div>
       </div>
     </section>
@@ -325,31 +381,31 @@
     <section class="content-section campaign-section" id="wahlkampf">
       <div class="wrap campaign-box">
         <div class="reveal">
-          <div class="eyebrow">04 / Einblicke</div>
+          <div class="eyebrow">Einblicke</div>
           <h2>Unsere Ideen.<br>Unsere Stimmen.</h2>
-          <p>Hier gibt es Neuigkeiten, Einblicke in unsere Arbeit, unsere Wahlrede und Materialien rund um JSD.</p>
-          <!-- TODO: Hier Link zur Wahlrede oder zu Materialien einfügen, z. B.
-               <p><a class="button" href="wahlrede.pdf">Wahlrede ansehen</a></p> -->
+          <p>Lerne unsere Ziele kennen und erfahre, wie du mit unserem Spitzenkandidaten ins Gespräch kommen kannst.</p>
+          <div class="campaign-facts">
+            <div><strong>28.01.2027</strong><span>Wahltag für die 8. Klassen.</span></div>
+            <div><strong>Fragen an den Spitzenkandidaten</strong><span>Fragen an Kostiantyn Kruglovskyi können über Lernsax gestellt werden.</span></div>
+          </div>
         </div>
-        <div class="campaign-side reveal delay-1"><strong>JSD – Junge Stimme Deutschlands</strong><span>Deine Stimme. Deine Zukunft.</span></div>
+        <div class="campaign-side reveal delay-1"><strong>Kostiantyn Kruglovskyi</strong><span>Vorsitzender &amp; Spitzenkandidat</span><p style="color:#bac5d6;font-size:.86rem;margin-top:14px">JSD – Junge Stimme Deutschlands</p></div>
       </div>
     </section>
 
     <section class="content-section" id="fragen">
       <div class="wrap faq-layout">
         <div class="faq-intro reveal">
-          <div class="section-kicker">05 / Fragen &amp; Antworten</div>
+          <div class="section-kicker">Fragen &amp; Antworten</div>
           <h2>Du möchtest<br>mehr wissen?</h2>
-          <p>Hier beantworten wir die wichtigsten Fragen rund um JSD und unsere Ziele.</p>
+          <p>Was uns antreibt, was wir verändern möchten und wie du mit uns ins Gespräch kommen kannst.</p>
         </div>
         <div class="reveal delay-1">
-          <details class="faq-item"><summary>Wofür steht JSD?</summary><p>JSD steht für „Junge Stimme Deutschlands“. Wir wollen besonders jungen Menschen eine Stimme geben und uns für eine bessere Zukunft einsetzen.</p></details>
-          <details class="faq-item"><summary>Wer gehört zum Team?</summary><p>Unser Team besteht aus Kostiantyn Kruglovskyi, Hugo Träger, Eric Schmidt, Len Einenkel, Leopold Plewka und Jonathan Ápro.</p></details>
-          <details class="faq-item"><summary>Welche Themen sind euch wichtig?</summary><p>Unsere fünf Schwerpunkte sind Schulsystem, Umweltschutz, Menschenrechte, Wirtschaft und Tierschutz.</p></details>
-          <details class="faq-item"><summary>Wie kann ich euch erreichen?</summary>
-            <!-- TODO: Echte Kontaktdaten eintragen, z. B. <a href="mailto:deine@mail.de">deine@mail.de</a> -->
-            <p>Kontaktdaten folgen in Kürze.</p>
-          </details>
+          <details class="faq-item"><summary>Warum gibt es JSD – und wofür setzt ihr euch ein?</summary><p>JSD steht für „Junge Stimme Deutschlands“. Wir möchten den Alltag junger Menschen verbessern, ihre Zukunftschancen stärken und Verantwortung für Umwelt, Gesellschaft und Tiere übernehmen.</p></details>
+          <details class="faq-item"><summary>Wer steckt hinter JSD?</summary><p>Unser Team besteht aus Kostiantyn Kruglovskyi (Vorsitzender und Spitzenkandidat), Len Einenkel (stellvertretender Vorsitzender), Hugo Träger und Eric Schmidt (Recherche), Leopold Plewka (Dokumentation und Recherche) sowie Jonathan Ápro (Zusatzinformationen).</p></details>
+          <details class="faq-item"><summary>Welche fünf Themen stehen im Mittelpunkt eures Programms?</summary><p>Unsere Schwerpunkte sind Bildung und Schulsystem, Umwelt und Klima, Menschenrechte und Gleichberechtigung, Wirtschaft und Arbeit sowie Tierschutz.</p></details>
+          <details class="faq-item"><summary>Was wollt ihr an Schulen konkret verbessern?</summary><p>Wir setzen uns für mehr Lehrkräfte, modernisierte Lehrpläne, ein Schulfach Medienkompetenz und eine bessere Ausstattung der Schulen ein.</p></details>
+          <details class="faq-item"><summary>Wie kann ich dem Spitzenkandidaten eine Frage stellen?</summary><p>Du kannst deine Frage an Kostiantyn Kruglovskyi über Lernsax richten.</p></details>
         </div>
       </div>
     </section>
